@@ -5,7 +5,7 @@
 	"scripts": {
 		"build": "node build/js.ts -i src -o dist"
 	},
-	"dependencies": {
+	"devDependencies": {
 		"terser": "5.51.4"
 	}
 }
